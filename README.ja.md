@@ -2,6 +2,8 @@
 
 [English](README.md) | **日本語**
 
+[![CI](https://github.com/Yukinari-Shibusawa/EasyMachineLanguage/actions/workflows/ci.yml/badge.svg)](https://github.com/Yukinari-Shibusawa/EasyMachineLanguage/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE) ![C++17](https://img.shields.io/badge/C%2B%2B-17-00599C.svg)
+
 ## 概要
 
 FOR/IF制御構文を持つ行指向のプログラムを解析・検証・実行する、独立したC++17ライブラリです。
@@ -54,6 +56,18 @@ END
 
 - [利用ガイド](docs/USAGE.md) — 構文、制限、ビルド、テスト、インストール
 - [開発ガイド](docs/DEVELOPMENT.md) — `ProgramHost`拡張、検証/実行モデル、テスト
+
+## 関連プロジェクト
+
+以下のライブラリは単独でも、組み合わせても使えます。
+
+| リポジトリ | 役割 |
+|---|---|
+| [ArduinoController](https://github.com/Yukinari-Shibusawa/ArduinoController) | USBシリアル経由のArduino Uno GPIO出力（デジタル・PWM・サーボ） |
+| [MarlinController](https://github.com/Yukinari-Shibusawa/MarlinController) | MarlinファームウェアのG-codeによるXYZ移動 |
+| [BeltConveyorController](https://github.com/Yukinari-Shibusawa/BeltConveyorController) | ベルトコンベアの登録と動作シーケンス |
+| **EasyMachineLanguage** （このリポジトリ） | 機械プログラム用のFOR/IF制御言語 |
+| [MachineCoordinator](https://github.com/Yukinari-Shibusawa/MachineCoordinator) | 上記ライブラリを組み合わせて1台の機械として動かす |
 
 ## ライセンスと免責事項
 

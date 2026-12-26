@@ -2,6 +2,8 @@
 
 **English** | [日本語](README.ja.md)
 
+[![CI](https://github.com/Yukinari-Shibusawa/EasyMachineLanguage/actions/workflows/ci.yml/badge.svg)](https://github.com/Yukinari-Shibusawa/EasyMachineLanguage/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE) ![C++17](https://img.shields.io/badge/C%2B%2B-17-00599C.svg)
+
 ## Overview
 
 A standalone C++17 library that parses, validates and runs line-oriented programs with FOR/IF control syntax.
@@ -54,6 +56,18 @@ See the usage guide for the full syntax and how to embed the library.
 
 - [Usage guide (Japanese)](docs/USAGE.md): syntax, limits, build, tests, installation
 - [Development guide (Japanese)](docs/DEVELOPMENT.md): extending `ProgramHost`, the validation/execution model, tests
+
+## Related projects
+
+These libraries can be used on their own or together:
+
+| Repository | Role |
+|---|---|
+| [ArduinoController](https://github.com/Yukinari-Shibusawa/ArduinoController) | Arduino Uno GPIO output (digital, PWM, servo) over USB serial |
+| [MarlinController](https://github.com/Yukinari-Shibusawa/MarlinController) | XYZ motion through Marlin firmware G-code |
+| [BeltConveyorController](https://github.com/Yukinari-Shibusawa/BeltConveyorController) | Belt conveyor registration and motion sequences |
+| **EasyMachineLanguage** (this repo) | Small FOR/IF control language for machine programs |
+| [MachineCoordinator](https://github.com/Yukinari-Shibusawa/MachineCoordinator) | Combines the libraries above into one machine |
 
 ## License and disclaimer
 
