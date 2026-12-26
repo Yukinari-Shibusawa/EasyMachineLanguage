@@ -1,23 +1,25 @@
 # EasyMachineLanguage
 
-## 概要
+**English** | [日本語](README.ja.md)
 
-FOR/IF制御構文を持つ行指向のプログラムを解析・検証・実行する、独立したC++17ライブラリです。
-命令や条件で使う識別子の意味は、組み込み側が`ProgramHost`で定義します。
+## Overview
 
-## 主な機能
+A standalone C++17 library that parses, validates and runs line-oriented programs with FOR/IF control syntax.
+The host application defines the meaning of commands, and of the identifiers used in conditions, through `ProgramHost`.
 
-- 刻み幅を指定できる整数範囲の`FOR`ループと`IF`/`ELSE`条件分岐
-- ループ変数の命令行への展開とソース位置付きエラー
-- 実行前の検証と、IF分岐を含むホスト側検証状態の統合
-- 命令行をホストへそのまま渡すため、利用側DSLで複数軸移動や経路命令を表現可能
+## Features
 
-## 必要環境
+- `FOR` loops over integer ranges with an optional step, and `IF`/`ELSE` branches
+- Loop variables expanded into command lines, and errors that report the source position
+- Validation before execution, with the host's validation state merged across IF branches
+- Command lines passed to the host unchanged, so your own DSL can express multi-axis moves and path commands
 
-- CMake 3.16以降
-- C++17対応コンパイラ
+## Requirements
 
-## ビルドとテスト
+- CMake 3.16 or later
+- A C++17 compiler
+
+## Build and test
 
 ```sh
 cmake -S . -B build
@@ -25,10 +27,10 @@ cmake --build build
 ctest --test-dir build --output-on-failure
 ```
 
-## クイックスタート
+## Quick start
 
-プログラムは次のような行指向の構文で記述します。実際の命令は、組み込み側の
-`ProgramHost`実装が検証・実行します。
+Programs use the line-oriented syntax below. The host's `ProgramHost` implementation validates and runs the actual
+commands.
 
 ```text
 FOR step = 1 TO 3
@@ -46,17 +48,17 @@ MOVE X20
 END
 ```
 
-構文の詳細とライブラリの組み込み手順は利用ガイドを参照してください。
+See the usage guide for the full syntax and how to embed the library.
 
-## 詳細ドキュメント
+## Documentation
 
-- [利用ガイド](docs/USAGE.md) — 構文、制限、ビルド、テスト、インストール
-- [開発ガイド](docs/DEVELOPMENT.md) — `ProgramHost`拡張、検証/実行モデル、テスト
+- [Usage guide (Japanese)](docs/USAGE.md): syntax, limits, build, tests, installation
+- [Development guide (Japanese)](docs/DEVELOPMENT.md): extending `ProgramHost`, the validation/execution model, tests
 
-## ライセンスと免責事項
+## License and disclaimer
 
-[MIT License](LICENSE)で公開しています。コピー、改変、再配布、商用利用は自由です。
+Released under the [MIT License](LICENSE). You are free to copy, modify, redistribute and use it commercially.
 
-本ソフトウェアは現状有姿（AS IS）で提供され、動作・安全性・特定目的への適合性を含め、
-いかなる保証もありません。利用は**すべて利用者自身の責任**で行ってください。
-作者は、本ソフトウェアの利用または利用不能によって生じたいかなる損害についても責任を負いません。
+This software is provided "AS IS", without warranty of any kind, including any warranty of operation, safety or
+fitness for a particular purpose. **You use it entirely at your own risk.**
+The author is not liable for any damage arising from the use of, or inability to use, this software.
